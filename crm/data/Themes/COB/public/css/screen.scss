@@ -70,6 +70,7 @@ main {
         }
 
         input { color: $color-text-default; }
+        input.date { width: 15ex; }
     }
 
     #content-panel {
@@ -87,6 +88,7 @@ main {
 #ticketSearchForm {
     margin-left: $size-gutter;
     ul { list-style-type: none; padding:0 1rem; }
+    li { font-size: $font-size-small; }
     #display_fields {
         dl {
             margin:0; -webkit-column-count:2; -moz-column-count:2; column-count:2;

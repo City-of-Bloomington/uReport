@@ -1,6 +1,6 @@
 <?php
 /**
- * @copyright 2011-2021 City of Bloomington, Indiana
+ * @copyright 2011-2026 City of Bloomington, Indiana
  * @license http://www.gnu.org/licenses/agpl.txt GNU/AGPL, see LICENSE
  * @param \Solarium\QueryType\Select\Result\Result $this->result
  */
@@ -84,7 +84,7 @@ use Application\Url;
                                         $class = 'open="true"';
                                     }
                                     else {
-                                        $label = "<a href=\"$url\">$displayValue</a>";
+                                        $label = "<label><input name=\"$key\" value=\"$value\" type=\"radio\" onclick=\"this.form.submit();\"/> $displayValue</label>";
                                     }
 
                                     $list[] = "<li>$label ($count)</li>";
