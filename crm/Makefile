@@ -34,7 +34,7 @@ compile:
 package:
 	cd data/Themes/COB && rsync -rl ./vendor/City-of-Bloomington/factory-number-one/src/static/img/ ./public/img/
 	rsync -rl --exclude-from=buildignore --delete ./ ../build/$(APPNAME)
-	cd ../build && tar czf $(APPNAME).tar.gz $(APPNAME)
+	cd ../build && tar czf $(APPNAME)-$(VERSION).tar.gz $(APPNAME)
 
 test:
 	vendor/bin/phpstan analyse -l 5

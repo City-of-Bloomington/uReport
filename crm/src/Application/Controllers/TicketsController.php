@@ -82,6 +82,12 @@ class TicketsController extends Controller
             return;
         }
 
+        if (isset($_GET['bbox'])) {
+            header('HTTP/1.1 400 Bad Request', true, 400);
+            $this->template->blocks = [ new Block('400.inc') ];
+            return;
+        }
+
         $paginated = true;
         $format    = $_GET['format'] ?? 'html';
 
